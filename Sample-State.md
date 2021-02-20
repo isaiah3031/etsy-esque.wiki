@@ -1,4 +1,4 @@
-{
+`{
   entities: {
     products: {
       123454321: {
