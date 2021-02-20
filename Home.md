@@ -1,6 +1,6 @@
 BugTracker Live
 
-* MVP List
+* [MVP List](https://github.com/isaiah3031/etsy-esque/wiki/MVP-List)
 * Schema
 * Sample State
 * Frontend Routes and Components
