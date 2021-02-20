@@ -1,0 +1,10 @@
+* `/`
+  * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/cart`
+  * `CartDetails`
+* `/search/:query_string
+  * `SearchResults`
